@@ -7,7 +7,7 @@ import math
 import urllib.parse
 
 SITE = "https://xn--reiserd-jxa.no"
-REPO = "https://github.com/jobha/reiserad"
+REPO = "https://github.com/LegeOnline-AS/reiserad"
 LEVEL_TXT = {
     "all": "UD fraråder alle reiser",
     "necessary": "UD fraråder reiser som ikke er strengt nødvendige",

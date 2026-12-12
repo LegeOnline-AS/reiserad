@@ -40,7 +40,7 @@ OUT = ROOT / "data" / "press_nb.json"
 REVIEW = ROOT / "data" / "press_nb_review.json"
 DHLAB = "https://api.nb.no/dhlab"
 CATALOG = "https://api.nb.no/catalog/v1/items"
-UA = "reiserad.no (https://github.com/jobha/reiserad)"
+UA = "reiserad.no (https://github.com/LegeOnline-AS/reiserad)"
 PAUSE = 1  # sekunder mellom kall, høflig mot NB
 TIMEOUT, TRIES = 300, 4
 

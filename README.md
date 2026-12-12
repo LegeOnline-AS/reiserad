@@ -3,7 +3,7 @@
 Verdenskart over Utenriksdepartementets reiseadvarsler, med regionale
 advarsler og unntak tegnet inn. Live på **https://reiseråd.no** (reiserad.no sender videre)
 
-Feil i kartet? [Meld det her](https://github.com/jobha/reiserad/issues/new/choose).
+Feil i kartet? [Meld det her](https://github.com/LegeOnline-AS/reiserad/issues/new/choose).
 
 - Mørk rød: UD fraråder alle reiser
 - Oransjerød: UD fraråder reiser som ikke er strengt nødvendige
