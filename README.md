@@ -36,6 +36,7 @@ tools/ud_archive.py UDs dokumentarkiv 1995–, samlelister 2003–05, odin.dep.n
                     Datawrapper-kartet -> data/ud_archive.json – for hånd (--wayback henter arkivkopier, --write skriver)
 tools/og_image.py   site/og.png (delingsbilde) – kjøres for hånd
 brand/              logo.svg (kartnål med klode) og favicon-small.svg (16/32 px); PNG-ene lages med tools/render_icons.mjs
+data/gb/            låste geoBoundaries-filer der gjeldende utgave har endret regionnavn (se data/gb/README.md)
 deploy/nginx.conf   nginx-oppsettet for de gamle adressene (301 til reiserad.no)
 ```
 
