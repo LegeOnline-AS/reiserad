@@ -9,10 +9,11 @@ import urllib.parse
 SITE = "https://xn--reiserd-jxa.no"
 REPO = "https://github.com/LegeOnline-AS/reiserad"
 LEVEL_TXT = {
+    "leave": "UD fraråder alle reiser og ber nordmenn reise ut",
     "all": "UD fraråder alle reiser",
     "necessary": "UD fraråder reiser som ikke er strengt nødvendige",
 }
-COLORS = {"all": "#b3122e", "necessary": "#ef6a3a"}
+COLORS = {"leave": "#45071a", "all": "#b3122e", "necessary": "#ef6a3a"}
 
 e = html.escape
 
@@ -64,12 +65,12 @@ def svg_map(country, zones):
 
 
 STYLE = """
-:root { --bg:#f4f1ec; --card:#fff; --text:#1d1d1f; --muted:#66646b; --line:#e2ddd5; --all:#b3122e; --nec:#ef6a3a;
+:root { --bg:#f4f1ec; --card:#fff; --text:#1d1d1f; --muted:#66646b; --line:#e2ddd5; --all:#b3122e; --leave:#45071a; --nec:#ef6a3a;
   --land:#fbfaf7; --land-line:#cfc8bc; --link:#0b5cad; --warn-bg:#fff3d6; --warn:#7a5200; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121316; --card:#1c1d21; --text:#ecebef;
-  --muted:#a4a2ab; --line:#34353b; --all:#e0314f; --nec:#f08a4b; --land:#24262b; --land-line:#3b3d44; --link:#7cb6ff;
+  --muted:#a4a2ab; --line:#34353b; --all:#e0314f; --leave:#8e1438; --nec:#f08a4b; --land:#24262b; --land-line:#3b3d44; --link:#7cb6ff;
   --warn-bg:#3a2f14; --warn:#f3cf7a; } }
-:root[data-theme="dark"] { --bg:#121316; --card:#1c1d21; --text:#ecebef; --muted:#a4a2ab; --line:#34353b; --all:#e0314f;
+:root[data-theme="dark"] { --bg:#121316; --card:#1c1d21; --text:#ecebef; --muted:#a4a2ab; --line:#34353b; --all:#e0314f; --leave:#8e1438;
   --nec:#f08a4b; --land:#24262b; --land-line:#3b3d44; --link:#7cb6ff; --warn-bg:#3a2f14; --warn:#f3cf7a; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 Inter, system-ui, -apple-system, sans-serif; }
@@ -81,7 +82,7 @@ nav.crumbs a { color:var(--muted); }
 h1 { font-size:30px; line-height:1.2; letter-spacing:-.015em; margin:4px 0 12px; }
 h2 { font-size:18px; margin:28px 0 8px; }
 .badge { display:inline-block; padding:6px 12px; border-radius:8px; font-weight:600; font-size:15px; color:#fff; }
-.badge.all { background:var(--all); } .badge.necessary { background:var(--nec); }
+.badge.all { background:var(--all); } .badge.leave { background:var(--leave); } .badge.necessary { background:var(--nec); }
 .badge.none { background:transparent; color:var(--text); border:1px solid var(--line); font-weight:500; }
 .status { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.03em; margin-top:10px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:16px 0; }
@@ -274,6 +275,8 @@ def describe(rec):
         lead = f"UD har ingen reiseadvarsel for {name}."
     elif rec.get("regional") or rec.get("unmapped"):
         lead = f"UD fraråder reiser til deler av {name}."
+    elif rec["level"] == "leave":
+        lead = f"UD fraråder alle reiser til {name} og ber nordmenn forlate landet."
     else:
         lead = f"{LEVEL_TXT[rec['level']]} til {name}."
     rest = rec.get("ingress") or " ".join(rec.get("paragraphs") or [])
@@ -289,6 +292,8 @@ def country_page(iso, rec, country, zones, fetched, history=(), news=(), press=(
         badge = '<span class="badge none">Ingen reiseadvarsel fra UD</span>'
     elif rec.get("regional") or rec.get("unmapped"):
         badge = f'<span class="badge {rec["level"]}">UD fraråder reiser til deler av landet</span>'
+    elif rec["level"] == "leave":
+        badge = '<span class="badge leave">UD fraråder alle reiser og ber nordmenn forlate landet</span>'
     else:
         badge = f'<span class="badge {rec["level"]}">{LEVEL_TXT[rec["level"]]} til hele landet</span>'
 

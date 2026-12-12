@@ -2,9 +2,9 @@ name: deploy
 
 # Ved push til main og hver tredje time:
 #  - henter UDs reiseråd og bygger kartdata + landsider på den selvhostede
-#    runneren på Pi-en (regjeringen.no svarer 403 til GitHubs datasentre,
-#    så skrapingen må gå fra en vanlig linje). Siden serveres fra Vercel, så
-#    er Pi-en nede, står siden bare med siste data.
+#    runneren (regjeringen.no avviser forespørsler fra skyleverandørenes
+#    IP-adresser). Siden serveres fra Vercel, så er runneren utilgjengelig,
+#    viser siden siste publiserte data.
 #  - deployer site/ til Vercel (LegeOnline-teamet, prosjekt reiserad -> reiserad.no)
 #  - committer data/advisories.json når UD har endret noe (historikk i git)
 #  - åpner/oppdaterer en issue når en regional advarsel må tegnes inn på nytt
@@ -40,7 +40,7 @@ jobs:
       - name: Geodata-cache utenfor arbeidsmappen
         run: echo "REISERAD_CACHE=$HOME/.cache/reiserad" >> "$GITHUB_ENV"
 
-      # Pi-en har python3-shapely fra apt; geodata caches i REISERAD_CACHE.
+      # Runneren har python3-shapely fra apt; geodata caches i REISERAD_CACHE.
       - name: Hent UDs reiseråd
         run: python3 scraper/scrape.py
 

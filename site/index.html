@@ -25,19 +25,19 @@
 <style>
 :root {
   --bg: #f4f1ec; --panel: rgba(255,255,255,.94); --text: #1d1d1f; --muted: #66646b;
-  --line: #e2ddd5; --all: #b3122e; --nec: #ef6a3a; --land: #fbfaf7; --land-line: #cfc8bc;
+  --line: #e2ddd5; --all: #b3122e; --leave: #45071a; --nec: #ef6a3a; --land: #fbfaf7; --land-line: #cfc8bc;
   --sea: #dde7ee; --label: #3b3a40; --label-c: #57555e; --halo: rgba(255,255,255,.9); --link: #0b5cad; --warn-bg: #fff3d6; --warn: #7a5200; --shadow: 0 6px 24px rgba(0,0,0,.12);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #121316; --panel: rgba(28,29,33,.94); --text: #ecebef; --muted: #a4a2ab;
-    --line: #34353b; --all: #e0314f; --nec: #f08a4b; --land: #24262b; --land-line: #3b3d44;
+    --line: #34353b; --all: #e0314f; --leave: #8e1438; --nec: #f08a4b; --land: #24262b; --land-line: #3b3d44;
     --sea: #15181d; --label: #d8d7dd; --label-c: #b9b7c0; --halo: rgba(0,0,0,.85); --link: #7cb6ff; --warn-bg: #3a2f14; --warn: #f3cf7a; --shadow: 0 6px 24px rgba(0,0,0,.5);
   }
 }
 :root[data-theme="dark"] {
   --bg: #121316; --panel: rgba(28,29,33,.94); --text: #ecebef; --muted: #a4a2ab;
-  --line: #34353b; --all: #e0314f; --nec: #f08a4b; --land: #24262b; --land-line: #3b3d44;
+  --line: #34353b; --all: #e0314f; --leave: #8e1438; --nec: #f08a4b; --land: #24262b; --land-line: #3b3d44;
   --sea: #15181d; --label: #d8d7dd; --label-c: #b9b7c0; --halo: rgba(0,0,0,.85); --link: #7cb6ff; --warn-bg: #3a2f14; --warn: #f3cf7a; --shadow: 0 6px 24px rgba(0,0,0,.5);
 }
 * { box-sizing: border-box; }
@@ -60,7 +60,7 @@ html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
 .legend { display: grid; gap: 6px; padding: 4px 16px 12px; font-size: 13px; }
 .legend div { display: flex; align-items: center; gap: 9px; }
 .sw { width: 18px; height: 13px; border-radius: 3px; flex: none; border: 1px solid rgba(0,0,0,.15); }
-.sw.all { background: var(--all); } .sw.nec { background: var(--nec); }
+.sw.leave { background: var(--leave); } .sw.all { background: var(--all); } .sw.nec { background: var(--nec); }
 .sw.part { background: repeating-linear-gradient(45deg, var(--nec) 0 3px, transparent 3px 6px); }
 .sw.none { background: var(--land); }
 .sw.unk { background: var(--muted); opacity: .35; }
@@ -112,7 +112,7 @@ body:not(.hist) .timeline .tl-now { visibility: hidden; }
 .pop h2 { margin: 0 0 2px; font-size: 16px; }
 .pop .status { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
 .pop .zone { margin: 8px 0 4px; padding: 6px 9px; border-radius: 7px; font-weight: 600; font-size: 13px; color: #fff; }
-.pop .zone.all { background: var(--all); } .pop .zone.necessary { background: var(--nec); }
+.pop .zone.leave { background: var(--leave); } .pop .zone.all { background: var(--all); } .pop .zone.necessary { background: var(--nec); }
 .pop .zone.clear { background: transparent; color: var(--text); border: 1px solid var(--line); font-weight: 500; }
 .pop p { margin: 6px 0; }
 .pop .paras { max-height: 260px; overflow: auto; font-size: 13px; }
@@ -136,7 +136,7 @@ body:not(.hist) .timeline .tl-now { visibility: hidden; }
   border-radius: 8px; box-shadow: var(--shadow); padding: 6px 9px; font-size: 12.5px; line-height: 1.35; width: max-content; max-width: 260px; white-space: normal; }
 .leaflet-tooltip.tip::before { display: none; }
 .tip .tip-level { font-weight: 600; }
-.tip .tip-level.all { color: var(--all); } .tip .tip-level.necessary { color: var(--nec); }
+.tip .tip-level.leave { color: var(--leave); } .tip .tip-level.all { color: var(--all); } .tip .tip-level.necessary { color: var(--nec); }
 .tip .tip-note { color: var(--muted); font-size: 11.5px; }
 .leaflet-bar a { background: var(--panel); color: var(--text); border-color: var(--line); }
 
@@ -166,6 +166,7 @@ body:not(.hist) .timeline .tl-now { visibility: hidden; }
     </div>
   </header>
   <div class="legend">
+    <div><span class="sw leave"></span>Fraråder alle reiser og ber nordmenn reise ut</div>
     <div><span class="sw all"></span>Fraråder alle reiser</div>
     <div><span class="sw nec"></span>Fraråder reiser som ikke er strengt nødvendige</div>
     <div class="part-only"><span class="sw part"></span>Gjelder bare deler av området – les UD</div>
@@ -201,7 +202,7 @@ body:not(.hist) .timeline .tl-now { visibility: hidden; }
 <script>
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const LEVEL_TXT = { all: "Fraråder alle reiser", necessary: "Fraråder reiser som ikke er strengt nødvendige" };
+const LEVEL_TXT = { leave: "Fraråder alle reiser og ber nordmenn reise ut", all: "Fraråder alle reiser", necessary: "Fraråder reiser som ikke er strengt nødvendige" };
 
 // Ikke forbi polene; øst–vest er fritt (kopiene av verden).
 const map = L.map("map", { minZoom: 2, maxZoom: 12, zoomSnap: 0.5, inertiaMaxSpeed: 2500,
@@ -325,8 +326,8 @@ function popupHtml(iso, zone) {
 
 function fillFor(level, partial) {
   if (partial) return { fillColor: "url(#hatch)", fillOpacity: 1, color: css("--nec"), weight: 1 };
-  const col = level === "all" ? css("--all") : css("--nec");
-  return { fillColor: col, fillOpacity: .78, color: col, weight: .6 };
+  const col = level === "leave" ? css("--leave") : level === "all" ? css("--all") : css("--nec");
+  return { fillColor: col, fillOpacity: level === "leave" ? .92 : .78, color: col, weight: .6 };
 }
 
 function buildList(filter = "") {
@@ -336,7 +337,7 @@ function buildList(filter = "") {
     .filter(([, c]) => f ? c.name.toLowerCase().includes(f) : c.level)
     .sort((a, b) => (a[1].level ? 0 : 1) - (b[1].level ? 0 : 1) || a[1].name.localeCompare(b[1].name, "nb"));
   list.innerHTML = rows.map(([iso, c]) => {
-    const col = c.level === "all" ? css("--all") : c.level ? css("--nec") : "transparent";
+    const col = c.level === "leave" ? css("--leave") : c.level === "all" ? css("--all") : c.level ? css("--nec") : "transparent";
     const tag = !c.level ? "ingen advarsel" : c.regional || c.unmapped ? "deler av landet" : "hele landet";
     return `<button data-iso="${iso}"><span class="dot" style="background:${col};${c.level ? "" : "border:1px solid " + css("--line")}"></span>${esc(c.name)}<span class="tag">${tag}</span></button>`;
   }).join("") || `<p style="padding:8px 16px;color:var(--muted)">Ingen treff.</p>`;

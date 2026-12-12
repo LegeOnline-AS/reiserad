@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """UDs eldre reiseråd fra offisielle kilder som ikke dekkes av de andre verktøyene.
 
-Kjøres for hånd (regjeringen.no svarer bare fra en vanlig hjemmetilkobling), i tre steg:
+Kjøres for hånd (regjeringen.no avviser forespørsler fra skyleverandørenes IP-adresser), i tre steg:
     python3 tools/ud_archive.py            # søk i dokumentarkivet og hent sidene (struper med 429)
     python3 tools/ud_archive.py --wayback  # arkivkopier fra web.archive.org og Datawrapper
     python3 tools/ud_archive.py --write    # les alt fra .cache og skriv data/ud_archive.json

@@ -5,7 +5,7 @@ Skriver data/advisories.json: én post per land med URL, ingress, eventuell
 reiseadvarsel (tittel, dato-linje, avsnitt) og en hash av advarselsteksten,
 slik at build.py kan se om en manuelt kartlagt region-definisjon er utdatert.
 
-Kun standardbibliotek, så den kjører på Pi-runneren uten venv.
+Kun standardbibliotek, så den kjører på byggrunneren uten venv.
 """
 import hashlib
 import html

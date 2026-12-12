@@ -275,6 +275,15 @@ def auto_level(paragraphs):
     return "necessary" if "nødvendig" in txt else "all"
 
 
+# «... oppfordrer norske borgere til å forlate landet/området». Gjelder bare
+# dagens kart: soner som fraråder alle reiser blir "leave" (egen farge).
+LEAVE = re.compile(r"(oppfordr\w*|bør|anbefal\w*)[^.]{0,120}?\bforlate\b", re.I)
+
+
+def leave_advice(paragraphs):
+    return bool(LEAVE.search(" ".join(paragraphs)))
+
+
 def history_level(paragraphs):
     """(nivå, delvis) for en historisk tekst uten tegnede soner. Bare aktsomhet = ingen advarsel.
     Regionale advarsler vises som skravert hele land, som ukartlagte advarsler i dag."""
@@ -570,9 +579,11 @@ def build():
 
         country = ne[iso]
         spec = regions.get(slug)
+        leave = leave_advice(w["paragraphs"])
+        up = lambda lv: "leave" if leave and lv == "all" else lv
         if spec is None:
             regional = bool(REGIONAL_HINTS.search(" ".join(w["paragraphs"])))
-            level = auto_level(w["paragraphs"])
+            level = up(auto_level(w["paragraphs"]))
             rec["level"] = level
             if regional:
                 # Ny eller endret regional advarsel uten kartlegging: vis hele
@@ -589,16 +600,17 @@ def build():
             rec["stale"] = True
         levels = set()
         for g, z in paint(spec["zones"], country, ne, Proj(country), iso):
-            levels.add(z["level"])
-            props = {"iso": iso, "level": z["level"], "label": z.get("label", "")}
+            lv = up(z["level"])
+            levels.add(lv)
+            props = {"iso": iso, "level": lv, "label": z.get("label", "")}
             for k in ("partial", "approx"):
                 if z.get(k):
                     props[k] = True
             f = feature(g, props)
             if f:
                 zones.append(f)
-                zones_by_iso.setdefault(iso, []).append((g, z["level"], bool(z.get("partial")), z.get("label", "")))
-        rec["level"] = "all" if "all" in levels else "necessary"
+                zones_by_iso.setdefault(iso, []).append((g, lv, bool(z.get("partial")), z.get("label", "")))
+        rec["level"] = next(lv for lv in ("leave", "all", "necessary") if lv in levels or lv == "necessary")
         rec["regional"] = True
         rec["exceptions"] = [z["label"] for z in spec["zones"] if z["level"] == "none"]
 
@@ -820,7 +832,7 @@ ZONES_CACHE = DATA / "timeline_zones.cache.json"
 
 def cached_history_zones(hist, info, ne, hregions):
     """history_zones er den tunge delen av bygget (~1,3 GB minne, flere minutter), for mye for
-    Pi-runneren (1,8 GB). Resultatet ligger derfor i data/timeline_zones.cache.json med et
+    byggrunneren. Resultatet ligger derfor i data/timeline_zones.cache.json med et
     fingeravtrykk av alt det bygges av, og regnes bare på nytt når det endrer seg (lokalt, når
     noen tegner soner). I CI brukes forrige resultat med en advarsel hvis avtrykket ikke stemmer."""
     iso_of_key = {rec["key"]: iso for iso, rec in info.items()}

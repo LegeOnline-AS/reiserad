@@ -5,6 +5,7 @@ advarsler og unntak tegnet inn. Live på **https://reiseråd.no** (reiserad.no s
 
 Feil i kartet? [Meld det her](https://github.com/LegeOnline-AS/reiserad/issues/new/choose).
 
+- Vinrød: UD fraråder alle reiser og ber nordmenn forlate landet eller området
 - Mørk rød: UD fraråder alle reiser
 - Oransjerød: UD fraråder reiser som ikke er strengt nødvendige
 - Skravert: gjelder bare deler av området (eller ny regional advarsel som ikke er tegnet inn ennå)
@@ -28,14 +29,14 @@ tools/commoncrawl_history.py  UDs landsider fra Common Crawl der Wayback mangler
                     --old: alle runder 2008–2018 for landsider.no/velg-reiserad); leser indeksfilene direkte – for hånd
 data/history_extra.json  UD-tekster funnet for hånd i andre arkivkopier (odin.dep.no, pressemeldinger, ambassadesider)
 tools/ud_news.py    UDs nyheter/pressemeldinger om reiseråd (2021–) -> data/ud_news.json; gir eksakte datoer – for hånd
-data/timeline_zones.cache.json  ferdigberegnede historiske soner (for tungt for Pi-en); bygges på nytt lokalt når soner endres – commit den
+data/timeline_zones.cache.json  ferdigberegnede historiske soner (for tungt å regne ut ved hver deploy); bygges på nytt lokalt når soner endres – commit den
 tools/nb_press.py    avisomtaler av UDs reiseråd i Nasjonalbiblioteket (1980-tallet–) -> data/press_nb.json; «Omtalt i pressen» på landsidene, farger ikke kartet – for hånd
 tools/nb_context.py  mer tekst rundt uklare NB-utdrag (samme avisutgave) til gjennomlesing av data/press_nb_review.json – for hånd
 tools/ud_archive.py UDs dokumentarkiv 1995–, samlelister 2003–05, odin.dep.no 2001–05, «Land med reiseråd» 2019– og
                     Datawrapper-kartet -> data/ud_archive.json – for hånd (--wayback henter arkivkopier, --write skriver)
 tools/og_image.py   site/og.png (delingsbilde) – kjøres for hånd
 brand/              logo.svg (kartnål med klode) og favicon-small.svg (16/32 px); PNG-ene lages med tools/render_icons.mjs
-deploy/nginx.conf   nginx-oppsettet på Pi-en (301 fra reiseråd til reiserad)
+deploy/nginx.conf   nginx-oppsettet for de gamle adressene (301 til reiserad.no)
 ```
 
 - **Hele land** tegnes automatisk ut fra teksten («fraråder alle reiser til X»).
@@ -108,14 +109,13 @@ Hostes på **Vercel** i LegeOnline-teamet (prosjekt `reiserad`, domene `reiserå
 (A `76.76.21.21`, www CNAME `cname.vercel-dns.com`, ikke proxied).
 
 GitHub Actions (`.github/workflows/deploy.yml`) kjører ved push og hver tredje
-time på en selvhostet runner på en Raspberry Pi (label
-`reiserad`): skraper, bygger og deployer `site/` til Vercel med secret
-`VERCEL_TOKEN`. Runneren må stå hjemme fordi regjeringen.no svarer 403 til
-GitHubs datasentre. Er Pi-en nede, står siden bare med siste data. Endringer i UDs tekster committes tilbake til
+time på en selvhostet runner (label `reiserad`): skraper, bygger og deployer
+`site/` til Vercel med secret `VERCEL_TOKEN`. Skrapingen bruker en egen runner fordi
+regjeringen.no avviser forespørsler fra skyleverandørenes IP-adresser. Er runneren
+utilgjengelig, viser siden siste publiserte data. Endringer i UDs tekster committes tilbake til
 `data/advisories.json`, så git-loggen er en historikk over reiserådene.
 
-De gamle adressene går fortsatt via Pi-en, der nginx (`deploy/nginx.conf`) bare sender
-videre til reiserad.no.
+De gamle adressene sendes videre til reiserad.no av nginx (`deploy/nginx.conf`).
 
 Vaksinelenkene går til LegeOnlines side for hvert land
 (`legeonline.no/reisevaksiner/<slug>`); koblingen ligger i `data/legeonline.json`

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """UDs nyheter og pressemeldinger om reiseråd fra regjeringen.no-søket, med land.
 
-Kjøres for hånd (regjeringen.no svarer 403 til datasentre):  python3 tools/ud_news.py
+Kjøres for hånd (regjeringen.no avviser forespørsler fra skyleverandørenes IP-adresser):  python3 tools/ud_news.py
 Skriver data/ud_news.json: [{"date", "title", "url", "type", "excerpt", "countries": [UD-nøkkel]}].
 history.py bruker dem til å tidfeste endringer som ellers bare er datert etter arkivkopier.
 """

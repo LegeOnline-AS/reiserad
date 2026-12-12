@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1200, 630
 SEA, LAND, LINE = (221, 231, 238), (251, 250, 247), (207, 200, 188)
-COL = {"all": (179, 18, 46), "necessary": (239, 106, 58)}
+COL = {"leave": (69, 7, 26), "all": (179, 18, 46), "necessary": (239, 106, 58)}
 FONT = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 FONT_R = "/System/Library/Fonts/Supplemental/Arial.ttf"
 
