@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T06:58:20+0100",
+ "fetched": "2026-12-18T18:44:39+0100",
  "source": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/id2414273/",
  "failed": [],
  "countries": {
@@ -309,7 +309,7 @@
   },
   "cuba": {
    "name": "Cuba",
-   "page_updated": "16.07.2026",
+   "page_updated": "18.12.2026",
    "ingress": "Cuba har for tiden problemer med det nasjonale strømnettet og det er mangel på drivstoff. Strømbrudd forekommer daglig over hele landet, og det påvirker vannforsyning, helsetilbud, og kommunikasjon. Nasjonale strømbrudd forekommer også hyppigere. Det er svært begrensede muligheter for å ta ut kontanter og reisende må ta med nok kontanter i euro eller amerikanske dollar for hele oppholdet. Det er også vanskelig å skaffe medisiner.",
    "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_cuba/id2415595/"
@@ -1065,16 +1065,16 @@
   },
   "mosambik": {
    "name": "Mosambik",
-   "page_updated": "25.02.2026",
-   "ingress": "Mellom oktober og desember 2024 var det omfattende demonstrasjoner i Mosambik i etterkant av presidentvalget. Situasjonen er nå roligere, men ytterligere demonstrasjoner kan blusse opp på kort varsel. Alle reisende bes om å unngå folkeansamlinger. Følg lokale myndigheters anvisninger og følg med på lokale nyheter. For mer informasjon om situasjonen i landet, se kapittelet «Sikkerhet».",
+   "page_updated": "18.12.2026",
+   "ingress": "Mosambik har blitt preget av politiske spenninger i etterkant av valget i 2024. Selv om situasjonen for tiden er stabil, kan ytterligere demonstrasjoner blusse opp på kort varsel. Alle reisende bes om å unngå folkeansamlinger. Følg lokale myndigheters anvisninger og følg med på lokale nyheter. For mer informasjon om situasjonen i landet, se kapittelet «Sikkerhet».",
    "warning": {
     "title": "Reiseadvarsel for Mosambik",
-    "status": "SIST OPPDATERT: 30. MAI 2025 - FORTSATT GYLDIG",
+    "status": "SIST OPPDATERT: 18. DESEMBER 2026 - FORTSATT GYLDIG",
     "paragraphs": [
-     "Utenriksdepartementet fraråder reiser som ikke er strengt nødvendige til provinsen Cabo Delgado, samt distriktene Erati og Memba i provinsen Nampula, og distriktene Mecula og Marrupa i provinsen Niassa i Mosambik."
+     "Utenriksdepartementet fraråder reiser som ikke er strengt nødvendige til provinsen Cabo Delgado, samt distriktene Erati, Memba og Lalaua i provinsen Nampula, og distriktene Mecula, Marrupa og Nipepe i provinsen Niassa i Mosambik."
     ]
    },
-   "hash": "b587542982ab",
+   "hash": "3442ee471e6f",
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_mosambik/id2414919/"
   },
   "myanmar": {
