@@ -158,8 +158,8 @@
   {"level": "necessary", "adm": "MDA/ADM1", "names": ["Transnistria", "Bender"], "label": "Transnistria"}
  ]},
  "mosambik": {"zones": [
-  {"level": "necessary", "adm": "MOZ/ADM1", "names": ["Cabo Delgado"], "label": "Cabo Delgado"},
-  {"level": "necessary", "adm": "MOZ/ADM2", "names": ["Erati", "Memba", "Mecula", "Marrupa"], "label": "Erati og Memba (Nampula), Mecula og Marrupa (Niassa)"}
+  {"level": "necessary", "adm": "MOZ/ADM2", "names": ["Ancuabe", "Balama", "Chiure", "Cidade De Pemba", "Ibo", "Macomia", "Mecufi", "Meluco", "Metuge", "Mocimboa Da Praia", "Montepuez", "Mueda", "Muidumbe", "Namuno", "Nangade", "Palma", "Quissanga"], "label": "Cabo Delgado"},
+  {"level": "necessary", "adm": "MOZ/ADM2", "names": ["Erati", "Memba", "Lalaua", "Mecula", "Marrupa", "Nipepe"], "label": "Erati, Memba og Lalaua (Nampula), Mecula, Marrupa og Nipepe (Niassa)"}
  ]},
  "nigeria": {"zones": [
   {"level": "necessary", "adm": "NGA/ADM1", "names": ["Abia", "Anambra", "Benue", "Edo", "Kogi", "Kwara", "Ondo", "Plateau", "Taraba"], "label": "Abia, Anambra, Benue, Edo, Kogi, Kwara, Ondo, Plateau og Taraba"},
