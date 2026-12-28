@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T12:29:51+0100",
+ "fetched": "2026-12-28T23:28:40+0100",
  "source": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/id2414273/",
  "failed": [],
  "countries": {
@@ -311,7 +311,14 @@
    "name": "Cuba",
    "page_updated": "28.12.2026",
    "ingress": "Media melder om amerikanske angrep mot militære mål i Havanna på Cuba 28. desember. Situasjonen er uoversiktlig og kan endre seg raskt. Vi anbefaler norske borgere å holde seg oppdatert om situasjonen gjennom lokale medier og informasjon fra myndighetene.",
-   "warning": null,
+   "warning": {
+    "title": "Reiseadvarsel for Cuba",
+    "status": "SIST OPPDATERT: 28. DESEMBER 2026 - FORTSATT GYLDIG",
+    "paragraphs": [
+     "Utenriksdepartementet fraråder reiser som ikke er strengt nødvendige til Cuba ."
+    ]
+   },
+   "hash": "2756964fc6b8",
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_cuba/id2415595/"
   },
   "danmark": {
@@ -754,8 +761,8 @@
   },
   "kappverde": {
    "name": "Kapp Verde",
-   "page_updated": "03.06.2026",
-   "ingress": "Norske borgere kan reise visumfritt i 30 dager til Kapp Verde hvis man registrerer sin reise og betaler en flyplassavgift senest fem dager før avreise. Du må ha pass som er gyldig i minst seks måneder etter utreise.",
+   "page_updated": "28.12.2026",
+   "ingress": "Norske borgere kan reise visumfritt i 30 dager til Kapp Verde hvis man registrerer sin reise og betaler en flyplassavgift senest fem dager før avreise. Du må ha pass som er gyldig i minst tre måneder etter utreise.",
    "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_kappverde/id2414891/"
   },
