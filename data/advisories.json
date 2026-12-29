@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T23:28:40+0100",
+ "fetched": "2026-12-29T18:17:05+0100",
  "source": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/id2414273/",
  "failed": [],
  "countries": {
@@ -675,8 +675,8 @@
   },
   "israel": {
    "name": "Israel",
-   "page_updated": "14.12.2026",
-   "ingress": "Sikkerhetssituasjonen i Israel kan forandre seg raskt. Særlig grunnet forholdene i regionen generelt, og i tilknytning til Iran spesielt. Det forekommer også demonstrasjoner grunnet den innenrikspolitiske situasjonen. Følg nyhetsbildet og råd fra israelske myndigheter og vurder egen sikkerhet.",
+   "page_updated": "29.12.2026",
+   "ingress": "Sikkerhetssituasjonen i Israel kan forandre seg raskt, særlig grunnet de regionalpolitiske forholdene. Det forekommer jevnlig og store innenrikspolitiske demonstrasjoner. Følg nyhetsbildet og råd fra israelske myndigheter og vurder egen sikkerhet.",
    "warning": {
     "title": "Reiseadvarsel for Israel",
     "status": "SIST OPPDATERT: 30.06.2026 - FORTSATT GYLDIG",
