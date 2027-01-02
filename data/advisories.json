@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T18:17:05+0100",
+ "fetched": "2027-01-02T14:44:09+0100",
  "source": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/id2414273/",
  "failed": [],
  "countries": {
@@ -111,8 +111,8 @@
   },
   "bahrain": {
    "name": "Bahrain",
-   "page_updated": "11.10.2026",
-   "ingress": "Sikkerhetssituasjonen i Midtøsten er uoversiktlig og alvorlig etter eskaleringen i konflikten mellom Israel, USA og Iran. Vurder egen sikkerhet, lytt til råd fra pålitelige lokale kilder, og søk tilflukt der dette anbefales. Endringer i flyvninger og stenging av luftrommet i deler av regionen kan skje på kort varsel.",
+   "page_updated": "02.01.2027",
+   "ingress": "Sikkerhetssituasjonen i Bahrain er alvorlig etter angrep i Iran og Israel. Vurder egen sikkerhet, lytt til råd fra pålitelige lokale kilder, og søk tilflukt der dette anbefales. Endringer i flyvninger og stenging av luftrommet i deler av regionen kan skje på kort varsel.",
    "warning": {
     "title": "Reiseadvarsel for Bahrain",
     "status": "SIST OPPDATERT: 22.07.2026 - FORTSATT GYLDIG",
@@ -415,8 +415,8 @@
   },
   "emiratene": {
    "name": "De forente arabiske emirater",
-   "page_updated": "12.11.2026",
-   "ingress": "Sikkerhetssituasjonen i Gulflandene er tett knyttet til regionale forhold. Situasjonen forblir spent og uforutsigbar og kan endre seg på kort varsel. Vurder egen sikkerhet, hold deg oppdatert i nyhetsbildet og lytt til råd fra pålitelige lokale kilder. Unngå militære baser og anlegg. Vær klar over at det er forbud mot fotografering og filming blant annet av sikkerhetsanlegg og militær aktivitet. Deling av dette på sosiale medier eller på annen måte, kan medføre strenge straffer.",
+   "page_updated": "02.01.2027",
+   "ingress": "Etter angrepene mot Iran natt til 2. januar, er situasjonen i Midtøsten svært alvorlig. Situasjonen er spent og uforutsigbar og kan endre seg på kort varsel. Vurder egen sikkerhet, hold deg oppdatert i nyhetsbildet og lytt til råd fra pålitelige lokale kilder. Unngå militære baser og anlegg. Vær klar over at det er forbud mot fotografering og filming blant annet av sikkerhetsanlegg og militær aktivitet. Deling av dette på sosiale medier eller på annen måte, kan medføre strenge straffer.",
    "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_emiratene/id2428549/"
   },
@@ -633,8 +633,8 @@
   },
   "irak": {
    "name": "Irak",
-   "page_updated": "19.11.2026",
-   "ingress": "Sikkerhetssituasjonen i Irak er ustabil og kan endres raskt. Det er en risiko for angrep mot militære og sivile installasjoner i Irak samt sivil uro. Norske borgere oppfordres til å holde seg unna militær- og sikkerhetsinstallasjoner samt demonstrasjoner. Luftrommet i Irak er åpent, men stengninger kan skje raskt og uten forvarsel. Sjekk vilkårene i din reiseforsikring.",
+   "page_updated": "02.01.2027",
+   "ingress": "Sikkerhetssituasjonen i Irak er ustabil og det meldes omangrep i landet. Luftrommet i Irak er stengt 2. januar 2027 som følge av situasjonen i Midtøsten. Stengningen kan forlenges. Sjekk vilkårene i din reiseforsikring. Det er en risiko for angrep mot militære og sivile installasjoner i Irak samt sivil uro. Norske borgere oppfordres til å holde seg unna militær- og sikkerhetsinstallasjoner samt demonstrasjoner.",
    "warning": {
     "title": "Reiseadvarsel for Irak",
     "status": "SIST OPPDATERT: 28.02.2026 - FORTSATT GYLDIG",
@@ -647,8 +647,8 @@
   },
   "iran": {
    "name": "Iran",
-   "page_updated": "21.10.2026",
-   "ingress": "Sikkerhetssituasjonen i Iran og i regionen er anspent og uforutsigbar og kan endre seg på kort varsel. Reise medfører stor risiko. Det går få flyvninger til og fra Iran. Luftrommet over Iran kan stenges på kort varsel. Vurder egen sikkerhet og lytt til råd fra pålitelige lokale kilder.",
+   "page_updated": "02.01.2027",
+   "ingress": "Sikkerhetssituasjonen i Iran er uforutsigbar og alvorlig. Vurder egen sikkerhet og lytt til råd fra pålitelige lokale kilder.",
    "warning": {
     "title": "Reiseadvarsel for Iran",
     "status": "SIST OPPDATERT: 14. JANUAR 2026 - FORTSATT GYLDIG",
@@ -675,8 +675,8 @@
   },
   "israel": {
    "name": "Israel",
-   "page_updated": "29.12.2026",
-   "ingress": "Sikkerhetssituasjonen i Israel kan forandre seg raskt, særlig grunnet de regionalpolitiske forholdene. Det forekommer jevnlig og store innenrikspolitiske demonstrasjoner. Følg nyhetsbildet og råd fra israelske myndigheter og vurder egen sikkerhet.",
+   "page_updated": "02.01.2027",
+   "ingress": "Israel blir angrepet av ballistiske missiler fra Iran grunnet pågående krig. Følg nyhetsbildet og råd fra israelske myndigheter og vurder egen sikkerhet.",
    "warning": {
     "title": "Reiseadvarsel for Israel",
     "status": "SIST OPPDATERT: 30.06.2026 - FORTSATT GYLDIG",
@@ -724,8 +724,8 @@
   },
   "jordan": {
    "name": "Jordan",
-   "page_updated": "05.10.2026",
-   "ingress": "Selv om sikkerhetssituasjonen i Jordan vurderes som stabil, er den regionale situasjonen i Midtøsten uforutsigbar og kan endre seg på kort varsel. Dette kan påvirke luftrommet og føre til endringer i flytrafikken. Reisende anbefales derfor å forsikre seg om at reiseforsikringen gir tilstrekkelig dekning. Følg råd fra jordanske myndigheter og vurder egen sikkerhet. Unngå områder rundt militære installasjoner og baser.",
+   "page_updated": "02.01.2027",
+   "ingress": "Sikkerhetssituasjonen i Jordan vurderes som uforutsigbar, og påvirkes av eskaleringen mellom USA, Israel og Iran. En rekke missiler fra Iran mot Israel skytes ned i jordansk luftrom, og kan medføre nedfall. Luftrommet er fortsatt åpent, men kan stenges på kort varsel. Andre endringer i flytrafikken kan også forekomme. Reisende anbefales å sørge for reiseforsikring med tilstrekkelig dekning. Følg råd fra jordanske myndigheter, inkludert nødvarslene som sendes ut på telefon og vurder egen sikkerhet. Unngå områder rundt militære installasjoner og baser.",
    "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_jordan/id2428573/"
   },
@@ -1193,9 +1193,16 @@
   },
   "oman": {
    "name": "Oman",
-   "page_updated": "11.10.2026",
-   "ingress": "Sikkerhetssituasjonen i Oman er alvorlig som følge av den pågående regionale konflikten. Hovedflyplassen er åpen, men flyvninger vil kunne påvirkes ved eskalering av konflikten. Endringer kan skje raskt og uten forvarsel. Sjekk vilkårene i din reiseforsikring og ta kontakt med ditt flyselskap og reiseselskap for informasjon om utreisemuligheter og vilkår. Vurder egen sikkerhet, lytt til råd fra pålitelige lokale kilder, og søk tilflukt der dette anbefales.",
-   "warning": null,
+   "page_updated": "02.01.2027",
+   "ingress": "Sikkerhetssituasjonen i Oman er alvorlig etter nye angrep mellom Iran og Israel. Endringer kan skje raskt og uten forvarsel. Sjekk vilkårene i din reiseforsikring og ta kontakt med ditt flyselskap og reiseselskap for informasjon om utreisemuligheter og vilkår. Vurder egen sikkerhet, lytt til råd fra pålitelige lokale kilder, og søk tilflukt der dette anbefales.",
+   "warning": {
+    "title": "Reiseadvarsel for Oman",
+    "status": "SIST OPPDATERT: 02.01.2027 - FORTSATT GYLDIG",
+    "paragraphs": [
+     "Utenriksdepartementet fraråder reiser som ikke er strengt nødvendige til Oman."
+    ]
+   },
+   "hash": "f99603c704b3",
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_oman/id2424415/"
   },
   "osterrike": {
@@ -1291,8 +1298,8 @@
   },
   "qatar": {
    "name": "Qatar",
-   "page_updated": "12.11.2026",
-   "ingress": "Sikkerhetssituasjonen i Gulflandene er tett knyttet til regionale forhold. Situasjonen forblir spent og uforutsigbar og kan endre seg på kort varsel. Vurder egen sikkerhet, hold deg oppdatert i nyhetsbildet og lytt til råd fra pålitelige lokale kilder. Unngå militære baser og anlegg. Vær klar over at det er forbud mot fotografering og filming blant annet av sikkerhetsanlegg og militær aktivitet. Deling av dette på sosiale medier, eller på annen måte, kan medføre strenge straffer.",
+   "page_updated": "02.01.2027",
+   "ingress": "Sikkerhetssituasjonen i Qatar er alvorlig etter nye angrep mellom Iran og Israel. Situasjonen er spent og uforutsigbar og kan endre seg på kort varsel. Vurder egen sikkerhet, hold deg oppdatert i nyhetsbildet og lytt til råd fra pålitelige lokale kilder. Unngå militære baser og anlegg. Vær klar over at det er forbud mot fotografering og filming blant annet av sikkerhetsanlegg og militær aktivitet. Deling av dette på sosiale medier, eller på annen måte, kan medføre strenge straffer.",
    "warning": null,
    "url": "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/qatar_reiseinformasjon/id2464219/"
   },
